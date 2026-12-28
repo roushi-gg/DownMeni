@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Build / PyInstaller
+build/
+dist/
+*.spec
+
+# Local app data
+*.db
+*.part
+*.meta.json
+config.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw source image
+Gemini_Generated_Image_*.jpeg
